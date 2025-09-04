@@ -1,0 +1,8 @@
+xcuserdata/
+*.xcworkspace
+
+*.hmap
+
+*.ipa
+*.dSYM.zip
+*.dSYM
